@@ -8,7 +8,7 @@ import { Toaster } from "react-hot-toast";
 import ScrollTop from "./components/ScrollTop";
 import { AnimatePresence } from "framer-motion";
 import CategoryPage from "./pages/CategoryPage";
-import SearchResults from "./pages/searchResults";
+import SearchResults from "./pages/SearchResults";
 import Favorites from "./pages/Favorites/Favorites";
 function App() {
   const location = useLocation();
