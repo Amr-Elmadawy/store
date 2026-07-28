@@ -5,7 +5,7 @@ import ProductDetailsLoading from "../components/ProductDetailsLoading";
 import SliderProductsLoading from "../components/sliderProducts/SliderProductsLoading";
 import { CartContext } from "../components/Context/CartContext";
 import toast from "react-hot-toast";
-import { ProductDetailsImgs } from "../components/productDetailsImgs";
+import { ProductDetailsImgs } from "../components/ProductDetailsImgs";
 import ProductDetailsInfo from "../components/ProductDetailsInfo";
 import PageTransition from "../components/PageTransition";
 
